@@ -1,0 +1,25 @@
+{
+  "input": {
+    "cal_seed": 20261105,
+    "alpha": 0.05,
+    "n_cal": 285,
+    "n_train": 966,
+    "split_kind": "UCI_MATLAB_fixed_stratified_NOT_UEA_official",
+    "initial_rule": "first_middle_last_floor"
+  },
+  "bounds": {
+    "kappa": 9.646856307983398,
+    "beta": 9.733668327331543,
+    "q": 50.22655506234845,
+    "global_L": 132.28742027282715,
+    "alpha": 0.05,
+    "n_cal": 285,
+    "n_train_selected": 300,
+    "seed": 20261105,
+    "initial": 3,
+    "initial_rule": "first_middle_last_floor",
+    "inherited_after_acquisition": true,
+    "discrete_speed_only": true,
+    "source": "cde_active_v4_gpu_old/regularity3d.py, adapted only to exact 3-point initial grid"
+  }
+}

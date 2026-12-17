@@ -1,0 +1,22 @@
+{
+  "command": "train",
+  "branch": "clean",
+  "original_checkpoint": "runs/mixed/cubic/seed_0/best.pt",
+  "seed": 0,
+  "epochs": 12,
+  "grid": 193,
+  "lr": 0.0002,
+  "batch": 16,
+  "eps": 0.1,
+  "nu": 12.0,
+  "eta": 800.0,
+  "candidates": 5,
+  "aug_weight": 0.5,
+  "consistency_weight": 0.0,
+  "nobs_choices": "5,8,13,17",
+  "architecture": "original Mixed+Cubic",
+  "split": "UCI_MATLAB_fixed_stratified_NOT_UEA_official",
+  "max_dx": 0.35,
+  "min_substeps": 2,
+  "synthetic": false
+}

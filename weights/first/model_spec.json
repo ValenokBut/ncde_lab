@@ -1,0 +1,14 @@
+{
+  "architecture": "NeuralCDE-3D-v1",
+  "seed": 20261105,
+  "d": 3,
+  "hidden": 32,
+  "width": 64,
+  "max_dx": 0.35,
+  "min_substeps": 2,
+  "train_split": "data_pipeline_V4_fixed_20261105",
+  "train_limit": 0,
+  "training_mode": "DENSE_ONLY_100_PERCENT",
+  "checkpoint_selection": "DENSE_VAL_NLL_ONLY",
+  "channels": 3
+}

@@ -1,0 +1,7 @@
+eps,samples,clean_accuracy,clean_nll,adversarial_error_rate,found_prediction_flip_rate,empirical_robust_accuracy,rk4_ibp_class_invariance,rk4_ibp_certified_accuracy,continuum_conditional_class_invariance,continuum_conditional_correct,rk4_fixed_substeps_supported,rk4_certified_radius_mean
+0.0,500,0.744,0.7826868046546588,0.0,0.0,0.744,1.0,0.744,1.0,0.744,1.0,0.0
+0.025,500,0.744,0.7826868046546588,0.28,0.048,0.72,0.0,0.0,0.0,0.0,1.0,0.0
+0.05,500,0.744,0.7826868046546588,0.316,0.1,0.684,0.0,0.0,0.0,0.0,1.0,0.0
+0.1,500,0.744,0.7826868046546588,0.356,0.178,0.644,0.0,0.0,0.0,0.0,1.0,0.0
+0.15,500,0.744,0.7826868046546588,0.41,0.258,0.59,0.0,0.0,0.0,0.0,1.0,0.0
+0.2,500,0.744,0.7826868046546588,0.46,0.33,0.54,0.0,0.0,0.0,0.0,1.0,0.0

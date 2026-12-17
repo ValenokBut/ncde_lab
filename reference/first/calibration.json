@@ -1,0 +1,13 @@
+{
+  "uniform": {
+    "kappa": 4.417278289794922,
+    "beta": 7.664917469024658,
+    "q": 48.81741518182066,
+    "global_L": 132.28742027282715,
+    "alpha": 0.05,
+    "n_cal": 285,
+    "regime": "uniform",
+    "initial": 5,
+    "discrete_speed_only": true
+  }
+}

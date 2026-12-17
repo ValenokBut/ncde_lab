@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.pt binary
+*.zip binary
+reference/** -text
+weights/** -text

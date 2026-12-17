@@ -1,0 +1,28 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="ncde-lab"
+version="0.1.0"
+description="Neural CDE experiments with partial observations"
+requires-python=">=3.11"
+dependencies=["torch>=2.6","numpy>=2.0","scipy>=1.13","pandas>=2.2","scikit-learn>=1.5","matplotlib>=3.8","tqdm>=4.66"]
+
+[project.optional-dependencies]
+magnet=["pyarrow>=16"]
+dev=["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+ncde="ncde.cli:main"
+
+[tool.setuptools.packages.find]
+include=["ncde*"]
+
+[tool.ruff]
+line-length=100
+
+[tool.ruff.lint]
+select=["F","I","E9","UP006","UP007","B006"]
+[tool.pytest.ini_options]
+testpaths=["tests"]
